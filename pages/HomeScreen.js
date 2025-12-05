@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { View, Text, FlatList, TouchableOpacity, Button, Alert, Platform } from 'react-native'; // Added Platform
+import { View, Text, FlatList, TouchableOpacity, Button, Alert, Platform } from 'react-native'; 
 import axios from 'axios'; 
 import { useIsFocused } from '@react-navigation/native';
 import styles from '../styles'; 
@@ -68,9 +68,19 @@ export default function HomeScreen({ route, navigation }) {
 
   return (
     <View style={styles.container}>
-      {}
-      <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 15 }}>
-        <Text style={styles.welcomeText}>Hello, {name}!</Text>
+      
+      
+      <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 20 }}>
+        
+        
+        <View style={{ flex: 1, marginRight: 10 }}> 
+            <Text style={styles.welcomeText}>Hello, {name}!</Text>
+            <Text style={{ fontSize: 14, color: '#444', marginTop: -10, marginBottom: 5 }}>
+              Track your daily expenses and stay on budget!
+            </Text>
+        </View>
+
+        
         <Button title="Log Out" color="red" onPress={handleLogout} />
       </View>
 
